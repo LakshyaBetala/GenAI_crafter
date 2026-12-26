@@ -3,6 +3,8 @@
 > **AI-Powered Content Generation Platform** - Create blogs, captions, summaries, and more using local GPT4All models. 100% offline, private, and powerful.
 
 
+**On this page** · [Features](#-features) · [Architecture](#️-architecture) · [Quick Start](#-quick-start) · [Usage Guide](#-usage-guide) · [API Endpoints](#-api-endpoints)
+
 ## ✨ Features
 
 ### 🎯 **Content Generation**
@@ -66,8 +68,8 @@ genai-contentcrafter/
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
-   cd genai-contentcrafter
+   git clone https://github.com/LakshyaBetala/GenAI_crafter.git
+   cd GenAI_crafter
    ```
 
 2. **Download GPT4All Model**
